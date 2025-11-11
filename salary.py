@@ -1,9 +1,5 @@
-
-salary = float(input("Enter employee salary: ₹"))
-
-bonus = 0.10 * salary
-
+salary = 50000
+bonus = 10
 total_salary = salary + bonus
-
-print(f"Bonus Amount: ₹{bonus:.2f}")
-print(f"Total Salary including Bonus: ₹{total_salary:.2f}")
+print("Bonus Amount: ₹", bonus)
+print("Total Salary after adding bonus: ₹", total_salary)
